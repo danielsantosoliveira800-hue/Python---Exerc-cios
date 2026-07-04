@@ -1,0 +1,1 @@
+from ex112.utilidades112 import moeda, dados

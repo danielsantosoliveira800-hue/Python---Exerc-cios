@@ -1,0 +1,1 @@
+from ex111.utilidades111 import moeda, dados
